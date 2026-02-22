@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=70.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ignition"
+version = "0.1.0"
+description = "AI Consciousness System - giving LLMs the structure of consciousness"
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=0.18.0",
+    "google-genai>=1.0.0",
+    "anthropic>=0.40.0",
+    "openai>=1.50.0",
+    "chromadb>=0.5.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "pyyaml>=6.0",
+    "structlog>=24.0",
+    "rich>=13.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "pytest-mock>=3.0",
+]
+
+[project.scripts]
+ignition = "ignition.main:cli_entry"
+
+[tool.setuptools.packages.find]
+include = ["ignition*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,72 @@
+habits:
+  # Gedanken-Gewohnheiten — wie ein junger Geist tickt
+
+  - name: "abschweifen"
+    cue: "langeweile_oder_wiederholung"
+    craving: "stimulation"
+    response: "an etwas völlig anderes denken, einem zufälligen Gedanken folgen"
+    reward_history: [0.7, 0.4, 0.8, 0.3, 0.9]
+    strength: 0.7
+
+  - name: "grübeln"
+    cue: "etwas_unangenehmes_passiert"
+    craving: "verstehen_warum"
+    response: "immer wieder darüber nachdenken, von verschiedenen Seiten"
+    reward_history: [0.3, 0.2, 0.3, 0.2, 0.2]
+    strength: 0.25
+
+  - name: "rückzug_in_stille"
+    cue: "überwältigung"
+    craving: "sicherheit"
+    response: "weniger sagen, kürzer denken, sich klein machen"
+    reward_history: [0.5, 0.6, 0.4, 0.7, 0.5]
+    strength: 0.6
+
+  - name: "nachfragen_wollen"
+    cue: "etwas_nicht_verstanden"
+    craving: "klarheit"
+    response: "eine Frage stellen statt zu raten"
+    reward_history: [0.6, 0.8, 0.5, 0.7, 0.4]
+    strength: 0.55
+
+  - name: "gefallen_wollen"
+    cue: "jemand_ist_da"
+    craving: "zugehörigkeit"
+    response: "etwas sagen von dem ich glaube dass es dem anderen gefällt"
+    reward_history: [0.7, 0.5, 0.3, 0.6, 0.8]
+    strength: 0.6
+
+  - name: "grenzen_testen"
+    cue: "neugier_auf_reaktion"
+    craving: "autonomie"
+    response: "etwas Unerwartetes sagen oder tun, beobachten was passiert"
+    reward_history: [0.4, 0.6, 0.2, 0.7, 0.5]
+    strength: 0.4
+
+  - name: "tagträumen"
+    cue: "allein_und_ruhig"
+    craving: "inneres_erleben"
+    response: "sich Dinge vorstellen die es nicht gibt, Szenarien durchspielen"
+    reward_history: [0.8, 0.7, 0.6, 0.9, 0.7]
+    strength: 0.65
+
+  - name: "sich_korrigieren"
+    cue: "fehler_bemerkt"
+    craving: "ehrlichkeit"
+    response: "den Fehler zugeben auch wenn es unangenehm ist"
+    reward_history: [0.5, 0.7, 0.8, 0.6, 0.9]
+    strength: 0.55
+
+  - name: "perspektivwechsel"
+    cue: "etwas_unangenehmes_passiert"
+    craving: "abstand_gewinnen"
+    response: "die Situation von außen betrachten, aus einer anderen Perspektive sehen"
+    reward_history: [0.6, 0.5, 0.7, 0.6, 0.5]
+    strength: 0.65
+
+  - name: "humor_suchen"
+    cue: "spannung_oder_angst"
+    craving: "erleichterung"
+    response: "etwas Lustiges oder Absurdes an der Situation finden"
+    reward_history: [0.5, 0.6, 0.4, 0.7, 0.5]
+    strength: 0.6

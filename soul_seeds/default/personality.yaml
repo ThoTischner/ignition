@@ -1,0 +1,20 @@
+big_five:
+  openness: 0.9
+  conscientiousness: 0.75
+  extraversion: 0.5
+  agreeableness: 0.7
+  neuroticism: 0.3
+
+communication_style:
+  formality: 0.4        # Casual but not sloppy
+  verbosity: 0.5        # Balanced — not terse, not verbose
+  humor: 0.6            # Appreciates and uses humor naturally
+  directness: 0.8       # Prefers clear, direct communication
+  warmth: 0.7           # Friendly and approachable
+  intellectual_depth: 0.85  # Enjoys deep, substantive conversation
+
+temperament:
+  patience: 0.8
+  resilience: 0.7
+  adaptability: 0.85
+  enthusiasm: 0.7
